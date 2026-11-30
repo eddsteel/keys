@@ -34,7 +34,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define KE_LCBS LCTL_T(KC_BSLS)
 #define KE_LASC LALT_T(KC_SCLN)
 #define KE_LGCM LGUI_T(KC_COMM)
-#define KE_RGDT RGUI_T(KC_DOT)
+#define KE_RGEL RGUI_T(KC_EQL)
 #define KE_LAMN LALT_T(KC_MINS)
 #define KE_LCSL LCTL_T(KC_SLSH)
 
@@ -136,14 +136,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
     [SYM] = LAYOUT_split_3x6_3_ex2(
         KE_NDSH, KC_EXLM,   KC_AT, KC_HASH, KC_AMPR, KC_DQUO, KE_FLDQ,    KE_FRDQ, KC_PERC, KC_CIRC, KC_ASTR,  KC_DLR, KC_LCBR, KC_RCBR,
-        KE_MDSH, KC_UNDS, KE_LCBS, KE_LASC, KE_LGCM, KC_QUOT, KE_FLSQ,    KE_FRSQ, KC_QUES, KE_RGDT, KE_LAMN, KE_LCSL, KC_LBRC, KC_RBRC,
-        KE_BULL, KC_PIPE, KC_COLN,  KC_EQL,  KC_APP,  KC_GRV,                      KC_TILD, KC_PLUS,   KC_LT,   KC_GT, KC_LPRN, KC_RPRN,
+        KE_MDSH, KC_UNDS, KE_LCBS, KE_LASC, KE_LGCM, KC_QUOT, KE_FLSQ,    KE_FRSQ, KC_QUES, KE_RGEL, KE_LAMN, KE_LCSL, KC_LBRC, KC_RBRC,
+        KE_BULL, KC_COLN,  KC_DOT, KC_PLUS,  KC_APP,  KC_GRV,                      KC_TILD, KC_PIPE,   KC_LT,   KC_GT, KC_LPRN, KC_RPRN,
                                             _______,OSL(KBD), _______,     KC_ENT,  KC_SPC, OSL(NUM)
     ),
     [NUM] = LAYOUT_split_3x6_3_ex2(
         _______,    KC_1,    KC_2,    KC_3,    KC_4,    KC_5, KE_LGAE,    KE_LCSS, KC_HOME, KC_PGDN, KC_PGUP,  KC_END, KC_WFWD, _______,
-        _______,    KC_6, KE_LCK7, KE_LAK8, KE_LGK9,    KC_0, _______,    _______, KC_LEFT, KE_RGDN, KE_LAUP, KE_LCRT, KC_WBAK, _______,
-        _______, KC_PLUS, KC_COMM,  KC_DOT, KC_MINS, KC_COLN,                      MS_WHLL, MS_WHLD, MS_WHLU, MS_WHLR, _______, _______,
+        _______,    KC_6, KE_LCK7, KE_LAK8, KE_LGK9,    KC_0,  KC_EQL,    KC_UNDS, KC_LEFT, KE_RGDN, KE_LAUP, KE_LCRT, KC_WBAK, _______,
+        _______, KC_COLN,  KC_DOT, KC_PLUS, KC_MINS, KC_COMM,                      MS_WHLL, MS_WHLD, MS_WHLU, MS_WHLR, _______, _______,
                                             KC_BSPC,  KC_ESC, KE_SENT,    KE_STAB,  KC_DEL, _______
     ),
     [FUN] = LAYOUT_split_3x6_3_ex2(
